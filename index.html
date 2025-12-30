@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Life App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+    <!-- USER INPUT SCREEN -->
+    <section id="inputScreen">
+        <h1>Welcome 👋</h1>
+        <input type="text" id="username" placeholder="Enter your name">
+        <input type="date" id="dob">
+        <button id="startBtn">Start</button>
+    </section>
+
+    <!-- COUNTDOWN SCREEN -->
+    <section id="countdownScreen" class="hidden">
+        <h1 id="countdown">3</h1>
+    </section>
+
+    <!-- MAIN DASHBOARD -->
+    <section id="dashboard" class="hidden">
+
+        <h2 id="welcomeText"></h2>
+
+        <!-- LIVE AGE COUNTER -->
+        <div class="card">
+            <h3>Your Life Counter</h3>
+            <p id="ageCounter"></p>
+        </div>
+
+        <!-- CALCULATOR -->
+        <div class="card calculator">
+            <input type="text" id="calcDisplay" disabled>
+
+            <div class="buttons">
+                <button onclick="press('7')">7</button>
+                <button onclick="press('8')">8</button>
+                <button onclick="press('9')">9</button>
+                <button onclick="press('/')">÷</button>
+
+                <button onclick="press('4')">4</button>
+                <button onclick="press('5')">5</button>
+                <button onclick="press('6')">6</button>
+                <button onclick="press('*')">×</button>
+
+                <button onclick="press('1')">1</button>
+                <button onclick="press('2')">2</button>
+                <button onclick="press('3')">3</button>
+                <button onclick="press('-')">−</button>
+
+                <button onclick="press('0')">0</button>
+                <button onclick="clearCalc()">C</button>
+                <button onclick="calculate()">=</button>
+                <button onclick="press('+')">+</button>
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
